@@ -1,0 +1,7 @@
+torch
+onnx
+onnxruntime
+scikit-learn
+numpy
+psutil
+onnxscript

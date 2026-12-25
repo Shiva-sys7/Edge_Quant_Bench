@@ -1,0 +1,54 @@
+{
+  "env": {
+    "cpu": "x86_64",
+    "threads": 1,
+    "onnxruntime": "1.29.0",
+    "torch": "2.16.0+cu132",
+    "test_samples": 540,
+    "dataset": "scikit-learn digits, 32x32"
+  },
+  "variants": {
+    "base_fp32": {
+      "size_kb": 4481.8,
+      "accuracy": 0.9833,
+      "p50_ms": 0.3728,
+      "p95_ms": 0.4401,
+      "rss_delta_mb": 0.0
+    },
+    "base_int8_dynamic": {
+      "size_kb": 1129.0,
+      "accuracy": 0.9833,
+      "p50_ms": 1.926,
+      "p95_ms": 2.4861,
+      "rss_delta_mb": 0.0
+    },
+    "base_int8_static": {
+      "size_kb": 1130.4,
+      "accuracy": 0.9833,
+      "p50_ms": 0.2005,
+      "p95_ms": 0.3106,
+      "rss_delta_mb": 0.0
+    },
+    "pruned_fp32": {
+      "size_kb": 1393.3,
+      "accuracy": 0.9852,
+      "p50_ms": 0.2121,
+      "p95_ms": 0.2892,
+      "rss_delta_mb": 0.0
+    },
+    "pruned_int8_dynamic": {
+      "size_kb": 355.8,
+      "accuracy": 0.9852,
+      "p50_ms": 1.6448,
+      "p95_ms": 2.0548,
+      "rss_delta_mb": 0.0
+    },
+    "pruned_int8_static": {
+      "size_kb": 357.2,
+      "accuracy": 0.9852,
+      "p50_ms": 0.1141,
+      "p95_ms": 0.1934,
+      "rss_delta_mb": 0.0
+    }
+  }
+}
